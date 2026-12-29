@@ -1,0 +1,10 @@
+name: ara5993
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Energy & Autonomy Guide — Educational homemade biodigester guide (ARA 5993, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5993:
+    main: src/main.cr
