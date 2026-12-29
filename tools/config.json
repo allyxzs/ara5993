@@ -1,0 +1,33 @@
+{
+ "n": 5993,
+ "name": "Rural Energy & Autonomy Guide",
+ "function": "Educational homemade biodigester guide",
+ "palette": "#06d6a0",
+ "layout": "field",
+ "port": 59930,
+ "defaults": [
+  48.0,
+  12.0,
+  1.0,
+  9.0
+ ],
+ "result": [
+  36.0,
+  4.0,
+  21.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (energy tasks)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 14 L34 66 h22 L48 106 L88 50 H64 Z\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
